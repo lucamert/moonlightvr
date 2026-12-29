@@ -27,5 +27,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: MoonlightVR-APK
-         path: "**/*.apk"
-         
+          path: "**/*.apk"
